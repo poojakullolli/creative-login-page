@@ -16,7 +16,6 @@ A responsive and interactive webinar registration page featuring:
 - Easy-to-use embedded registration form from Visme
 - Spam prevention with Google reCAPTCHA
 
----
 
 ## How to Use
 
@@ -25,7 +24,6 @@ A responsive and interactive webinar registration page featuring:
 3. Update the Visme form embed details (`data-url`, `data-form-id`) in the HTML file to use your own registration form.
 4. Add your Google reCAPTCHA site key if you want to enable reCAPTCHA on your form.
 
----
 
 ## Technologies Used
 
@@ -35,20 +33,7 @@ A responsive and interactive webinar registration page featuring:
 - Visme for form embedding
 - Google reCAPTCHA
 
----
-
-## Live Demo
-
-Add your live demo link here once hosted.
-
----
-
-## License
-
-This project is free to use without any license restrictions.
-
----
 
 ## Contact
 
-For questions or feedback, contact: your.email@example.com
+For questions or feedback, contact: poojakullolli55@gmail.com
